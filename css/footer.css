@@ -1,0 +1,42 @@
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #000;
+}
+
+.footer-nav a {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+}
+
+
+/* 一番上に戻るボタン ============================================================================*/
+.uebtn {
+  position: fixed; /* 固定配置にする */
+  bottom: 30px; /* 画面の下から100pxの位置 */
+  right: 50px; /* 画面の右から30pxの位置 */
+  height: 30px;
+  width: 30px;
+  border-radius: 50%; /* 円形にする */
+  background-color: transparent; /* 背景を透明に */
+  border: 1px solid white; /* 白いボーダー */
+  cursor: pointer; /* ポインターを表示 */
+  opacity: 0.5;
+
+}
+
+.uebtn::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  display: block;
+  border-top: solid 1px #fff; /* 上線の色 */
+  border-right: solid 1px #fff; /* 右線の色 */
+  position: absolute;
+  top: 50%; /* ボタン内の上下中央 */
+  left: 50%; /* ボタン内の左右中央 */
+  transform: translate(-50%, -50%) rotate(-45deg); /* 中央配置と回転 */
+}
+
+

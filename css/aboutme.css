@@ -1,0 +1,137 @@
+/* styles.css */
+
+body {
+  margin: 0;
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+main{
+  font-family: 'MP FBVonness', Arial, sans-serif;
+}
+
+
+/* 一番上の文字 =============================================================================*/
+.about-top{
+  text-align: center;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  font-family: 'MP FBVonness', 'Arial Narrow', Arial, sans-serif;
+}
+
+.about-top h1{
+  font-size: 80px;
+  font-weight: 600;
+  margin-bottom: 0;
+  padding-top: 0;
+  letter-spacing: 3px;
+}
+
+.about-top p{
+  font-size: 15px;
+  margin-top: 5px;
+  letter-spacing: 5px;
+}
+
+/* プロフィール =============================================================================*/
+
+.profile {
+  background-color: black;
+  padding: 40px 0;
+  max-width: 50%;
+  margin: 0 auto;
+
+}
+
+.profile h2{
+  margin: auto 0;
+  text-align: center;
+  font-size: 40px;
+  font-family: "Noto Serif JP", serif;
+  letter-spacing: 10px;
+
+}
+
+.profile p{
+  font-size: 15px;
+  text-align: center;
+  font-family: "Noto Serif JP", serif;
+  letter-spacing: 2px;
+}
+
+/* 経歴エリア =============================================================================*/
+
+.history {
+  margin-top: 100px;
+  height: 400px;
+  background-color: #cdcdcd;
+  display: flex; /* 親要素にflexboxを適用 */
+  flex-direction: column; /* 子要素を縦方向に並べる */
+  justify-content: center; /* 子要素を垂直方向の中央に配置 */
+  align-items: center; /* 子要素を水平方向の中央に配置 */
+}
+
+.history h2,
+.history ul{
+  color: black;
+  font-family: "Noto Serif JP", serif;
+}
+
+.history h2 {
+  text-align: center;
+  font-size: 40px;
+  letter-spacing: 10px;
+  margin: 0;
+}
+
+.history ul {
+  list-style: none;
+padding-left: 80px;
+  margin: 0;
+  text-align: left;
+  line-height: 50px;
+}
+
+.history img{
+  height: 220px; /* 画像の高さ */
+  margin-left: -230px;
+  margin-top: -235px; /* リストからの間隔 */
+  vertical-align: middle; /* 縦方向の中央揃え */
+}
+
+
+
+/* スキル =============================================================================*/
+
+.skill{
+  height: 400px;
+  padding:30px 0;
+}
+
+.skill .skills {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skill h2{
+  font-family: "Noto Serif JP", serif;
+  text-align: center;
+  font-size: 40px;
+  letter-spacing: 10px;
+
+}
+
+.skill-item {
+  text-align: center;
+}
+
+.skill-item img {
+  height: 120px;
+  margin: 0 30px;
+}
+
+.skill-item p {
+  margin-top: 10px;
+  font-size: 20px;
+}

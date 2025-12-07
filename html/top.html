@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- 共通 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <!-- 各ページ -->
+    <link rel="stylesheet" href="../css/top.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="head-left">
+            <a href="top.html" class="logo">
+                N.S.
+            </a>
+            <span>/</span>
+            <a href="../../top.html" class="alltop">
+                ALL TOP
+            </a>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="top.html">TOP</a></li>
+                <li><a href="aboutme.html">ABOUT ME</a></li>
+                <li><a href="like.html">LIKE</a></li>
+                <li><a href="#other-titl">OTHER</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cloud">
+
+            <section class="main-top">
+                <img src="../img/rogo.png" alt="rogo">
+                <h1>Naoyuki Sato</h1>
+                <p> koreha satonaoyukino saitodayo yukkurishiteittene.</p>
+            </section>
+
+            <!-- すりガラス================================================================== -->
+            <section class="garasu">
+                <div class="garasu2">
+                    <div class="garasu3">
+                        <p class="garasu-title">About me</p>
+                        <p class="garasu-txt1"> AREYOUSATO / YESSATO</p>
+                        <div class="garasu-button">
+                            <button class="circle-garasu-button active">fff</button>
+                            <button class="circle-garasu-button">f15a24</button>
+                            <button class="circle-garasu-button">58e0ce</button>
+                        </div>
+                        <p class="text2">
+                            佐藤直之と申します。株式会社ネクサスで、
+                            開発業務に携わっています。休日もパソコンでコードを書いたりしています
+                            仕事では、「新しいを取り入れる」ということに情熱を持って取り組んでおり、
+                            効率的なアイデアを出すことを得意としています。
+                        </p>
+                        <form action="aboutme.html" method="get">
+                            <button type="submit" class="more">more</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- コンセプト================================================================== -->
+        <section class="top-like">
+            <div class="top-like-txt">
+                <h2>The things I like</h2>
+                <p>
+                    冬はスノーボード、夏は、夏は、夏をしています。<br>
+                    写真を撮りたいなーっておもて7万円のカメラ買ったけど、スマホのカメラで十分だった（ぴえん）<br>
+                    漫画が好きで、最近一番熱いのは「ハンチョウ」かなー<br>
+                </p>
+                <form action="like.html" method="get">
+                    <button type="submit" class="more">more</button>
+                </form>
+            </div>
+
+        </section>
+
+        <!-- 全ての商品================================================================== -->
+        <section class="other" id="other-titl">
+            <h2>OTHER</h2>
+            <div class="all-card-container">
+                <div class="card-container">
+                    <div class="card">
+                        <div class="card__front">
+                            <p class="card__text">
+                                好きな食べ物
+                            </p>
+                        </div>
+                        <div class="card__back">
+                            <p class="card__text">
+                                梨<br>
+                                チェロス<br>
+                                カレー<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-container">
+                    <div class="card">
+                        <div class="card__front">
+                            <p class="card__text">
+                                出身
+                            </p>
+                        </div>
+                        <div class="card__back">
+                            <p class="card__text">
+                                茨城県<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-container">
+                    <div class="card">
+                        <div class="card__front">
+                            <p class="card__text">
+                                嫌いなもの
+                            </p>
+                        </div>
+                        <div class="card__back">
+                            <p class="card__text">
+                                虫<br>
+                                ぎっくり腰<br>
+                                朝<br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <footer class="footer">
+        <div class="uebtn" onclick="scrollToTop()"></div> <!-- 一番上に戻るボタン -->
+        <p>The production was completed in December 2024.</p>
+        <nav class="footer-nav">
+            <a href="top.html">TOP</a>
+        </nav>
+    </footer>
+
+    <!--==============共通3===============-->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script type="text/javascript" src="../js/footer.js"></script>
+
+    <!--==============各ページ===============-->
+    <script type="text/javascript" src="../js/top.js"></script>
+</body>
+
+</html>

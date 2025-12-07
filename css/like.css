@@ -1,0 +1,226 @@
+/* styles.css */
+body {
+  margin: 0;
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+main{
+  font-family: 'MP FBVonness', Arial, sans-serif;
+}
+
+
+/* 全体カテゴリー ============================================================*/
+.fullPageScroll {
+  width: 100%;
+  height: 100vh;
+  scroll-snap-type: y mandatory;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* 各カテゴリー ============================================================*/
+.section {
+  height: 100vh;
+  padding: 10%;
+  scroll-snap-align: start;
+  text-align: center;
+}
+
+/* 各カテゴリー共通の文字の設定 */
+.section h2{
+  font-size: 100px;
+  margin: 0;
+  padding: 0;
+}
+.section h2,
+.section p{
+ text-align: center;
+}
+
+.section p{
+  margin-bottom: 50px;
+}
+
+
+
+/* likeのタイトル ============================================================*/
+.section1 {
+  background-color: #f26522;
+}
+
+.like-top {
+  display: flex; /* Flexbox を有効化 */
+  flex-direction: column; /* 子要素を縦方向に配置 */
+  justify-content: center; /* 上下方向の中央配置 */
+  align-items: center; /* 左右方向の中央配置 */
+  text-align: center; /* テキストを中央揃え */
+}
+
+/* タイトルの文字の設定 */
+.like-top h1,
+.like-top p{
+color: #fff;
+font-family: 'MP FBVonness', Arial, sans-serif;
+}
+
+.like-top h1{
+  font-size: 100px;
+  margin-bottom: 10px;
+}
+
+.like-top p{
+  font-size: 20px;
+  font-weight: 100;
+  letter-spacing: 5px;
+}
+
+
+
+
+
+/* 矢印 -------------------------------------------------------------------------*/
+
+
+.container {
+  margin:  0 auto;
+  transform: translate(-50%, -50%);
+  z-index: 999; /* 他の要素よりも前面に表示 */
+  width: 30px;
+  height: 30px;
+}
+
+.chevron {
+  position: absolute;
+  width: 28px;
+  height: 8px;
+  opacity: 0;
+  transform: scale3d(0.5, 0.5, 0.5);
+  animation: move 3s ease-out infinite;
+}
+
+.chevron:first-child {
+  animation: move 3s ease-out 1s infinite;
+}
+
+.chevron:nth-child(2) {
+  animation: move 3s ease-out 2s infinite;
+}
+
+.chevron:before,
+.chevron:after {
+  content: ' ';
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 51%;
+  background: #fff;
+}
+
+.chevron:before {
+  left: 0;
+  transform: skew(0deg, 30deg);
+}
+
+.chevron:after {
+  right: 0;
+  width: 50%;
+  transform: skew(0deg, -30deg);
+}
+
+@keyframes move {
+  25% {
+    opacity: 1;
+
+  }
+  33% {
+    opacity: 1;
+    transform: translateY(30px);
+  }
+  67% {
+    opacity: 1;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(55px) scale3d(0.5, 0.5, 0.5);
+  }
+}
+
+
+
+@keyframes pulse {
+  to {
+    opacity: 1;
+  }
+}
+
+
+
+/* スノーボード ============================================================*/
+.section2 {
+  background-color: #f5f5f5;
+}
+
+.section2 h2,
+.section2 p{
+  color: #1a1a1a;
+}
+
+/* 映画 ============================================================*/
+.section3 {
+  background-color: #d9e021;
+}
+
+/* マンガ ============================================================*/
+.section4 {
+  background-color: #58e0ce;
+}
+
+/* 画像の表示方法 ============================================================*/
+/* .items img {
+  width: 250px;
+  height: auto;
+  margin-top: 10px;
+  margin:0 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+} */
+
+.slider img {
+  width: 250px;
+  height: auto;
+  margin-top: 10px;
+  margin:0 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* スライダー ------------------------------------------------------------------------------------ */
+
+.slider {
+  margin:0 auto;
+  width: 94%;  
+}
+
+/* 左右に表示される画像、スライド速度 */
+.slider .slick-slide {
+  transform: scale(0.8);/*左右の画像のサイズを80%に*/
+  transition: all .5s;/*拡大や透過のアニメーションを0.5秒で行う*/
+  opacity: 0.5;/*透過50%*/
+}
+
+/* 中央の画像 */
+.slider .slick-slide.slick-center {
+  transform: scale(1);/*中央の画像のサイズだけ等倍に*/
+  opacity: 1;/*透過なし*/
+}
+
+/* ナビゲーションドット */
+.slick-dots li button:before {
+  color: #ccc;
+  font-size: 8px;
+}
+.slick-dots li.slick-active button:before{
+  color: #333;
+}

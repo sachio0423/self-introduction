@@ -1,0 +1,334 @@
+/* styles.css */
+body {
+  margin: 0;
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+main{
+  font-family: 'MP FBVonness', Arial, sans-serif;
+}
+
+
+/* body======================================================================================== */
+/* 背景の雲 */
+.cloud {
+  background: url('../img/kuraudo.gif') no-repeat center center / cover;
+}
+
+/* ロゴ部分======================================================================================== */
+.main-top {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+
+.main-top h1 {
+  font-size: 50px;
+  font-family: 'MP FBVonness', 'Arial Narrow', Arial, sans-serif;
+  margin: 0;
+}
+
+.main-top p {
+  font-size: 20px;
+}
+
+.main-top img {
+  height: 100px;
+  margin: 20px;
+}
+
+/* すりガラス======================================================================================== */
+
+
+.garasu {
+  padding-bottom: 70px;
+}
+
+
+
+.garasu2 {
+  backdrop-filter: blur(30px);
+  /* background-color: rgba(122, 218, 240, 0.207); */
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-right-color: rgba(255, 255, 255, 0.2);
+  border-bottom-color: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  text-align: center;
+  padding: 50px;
+  display: flex;
+  max-width: 50%;
+  margin: auto;
+  height: auto;
+  filter: drop-shadow(10px 10px 20px black);
+}
+
+
+
+
+.garasu-title {
+  font-size: 32px;
+  font-weight: 700;
+  font-family: 'MP FBVonness', Arial, sans-serif;
+  /* border-bottom: solid 1px #ff6a00; */
+  position: relative;
+  /*positionをrelativeに指定*/
+  margin-bottom: 20px;
+  padding: 0;
+  text-align: center;
+  margin-top: 0;
+}
+
+.garasu-title::after {
+  position: absolute;
+  content: "";
+  background-color: #ff6a00;
+  width: 70px;
+  /* 線の幅 */
+  height: 2px;
+  /* 線の高さ */
+  bottom: -10px;
+  /* タイトルからの距離 */
+  left: 50%;
+  /* 親要素の幅の50%の位置に配置 */
+  transform: translateX(-50%);
+  /* 自分の幅の半分だけ左に移動 */
+}
+
+.garasu-txt1 {
+  font-size: 10px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.text2 {
+  font-size: 12px;
+  line-height: 30px;
+  letter-spacing: 1px;
+  width: 70%;
+  margin: auto;
+  margin-bottom: 30px;
+}
+
+/* ボタン------------------------------------------------------------------------------------ */
+.garasu-button {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  /* ボタン間の隙間 */
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 100;
+  text-align: center;
+  margin-bottom: 15px;
+  
+}
+
+.circle-garasu-button {
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  /* 円形にする */
+  background: transparent;
+  border: 1px solid #FFF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  cursor: pointer;
+font-size: 8px;
+}
+
+.active {
+  background-color: #FFF;
+  color: #000;
+}
+
+
+
+
+
+/* ライク部分======================================================================================== */
+.top-like {
+  height: 500px;
+  background: url('../img/yama.png') no-repeat center center / cover;
+
+  display: flex;
+  justify-content: center;
+  /* 水平方向の中央 */
+  align-items: center;
+  /* 垂直方向の中央 */
+}
+
+.top-like h2 {
+  position: relative;
+  /* ::after の基準位置を指定 */
+  display: inline-block;
+  /* 中央揃えのため */
+  margin-bottom: 20px;
+  /* 必要に応じて調整 */
+}
+
+.top-like h2::after {
+  position: absolute;
+  content: "";
+  background-color: #ff6a00;
+  width: 70px;
+  /* 線の幅 */
+  height: 2px;
+  /* 線の高さ */
+  bottom: -10px;
+  /* `h2` の下に配置 */
+  left: 50%;
+  /* 中央に配置 */
+  transform: translateX(-50%);
+  /* 中央揃え */
+}
+
+
+
+.top-like p {
+  margin: 50px;
+  line-height: 50px;
+}
+
+.more {
+  height: 50px;
+  /* ボタンの高さを調整 */
+  width: 150px;
+  /* ボタンの幅を調整 */
+  background-color: transparent;
+  /* 背景色なし */
+  border: 2px solid #fff;
+  /* 黒色の線を追加 */
+  color: #fff;
+  /* テキストの色 */
+  font-size: 16px;
+  /* フォントサイズ */
+  font-weight: bold;
+  /* 太字 */
+  text-transform: uppercase;
+  /* すべて大文字に変換（任意） */
+  border-radius: 5px;
+  /* 角を少し丸める */
+  cursor: pointer;
+  /* ホバー時にポインター表示 */
+  transition: all 0.3s ease;
+  /* アニメーション（ホバー効果用） */
+}
+
+.more:hover {
+  background-color: #000;
+  /* ホバー時の背景色 */
+  color: #ff6a00;
+  /* ホバー時のテキスト色 */
+  border-color: #ff6a00;
+  /* ホバー時の線の色 */
+  filter: drop-shadow(5px 5px 5px black);
+}
+
+/* コンセプト/商品部分 共通 ------------------------------------------------------------------------- */
+
+
+.top-like,
+.other {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.top-like h2,
+.other h2 {
+  font-size: 32px;
+}
+
+/* 全商品部分======================================================================================== */
+
+.other h2 {
+  display: inline-block;
+  position: relative;
+  padding-bottom: 5px; /* 文字と線の距離を調整 */
+  margin-bottom: 20px; /* 要素全体の下余白を設定 */
+}
+
+.other h2::after {
+  position: absolute;
+  content: "";
+  background-color: #ff6a00;
+  width: 70px;
+  /* 線の幅 */
+  height: 2px;
+  /* 線の高さ */
+  bottom: -10px;
+  /* `h2` の下に配置 */
+  left: 50%;
+  /* 中央に配置 */
+  transform: translateX(-50%);
+  /* 中央揃え */
+}
+
+
+/* カード-------------------------------------------------------------------------------------------- */
+
+.other h2{
+  margin-bottom: 50px;
+}
+
+
+.all-card-container {
+  display: flex;
+  justify-content: center; /* 要素間を均等に配置 */
+  align-items: center; /* 要素を縦方向の中央に揃える */
+  flex-wrap: wrap; /* 必要なら折り返しを許可 */
+  gap: 15px; /* カード間の間隔を狭める */
+  padding: 20px; /* 全体に余白を追加 */
+  margin-bottom: 50px;
+}
+
+.card {
+  text-align: center;
+  margin: 0 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 200px; /* 幅を狭める */
+  height: 250px; /* 高さも調整 */
+  background-color: #333;
+  color: #fff;
+  overflow: hidden;
+  border-radius: 10px;
+  filter: drop-shadow(7px 7px 8px rgb(0, 0, 0 , 0.3));
+}
+
+.card__front,
+.card__back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid; /* Gridを有効化 */
+  place-items: center; /* 縦横の中央揃えを同時に適用 */
+  width: 100%;
+  height: 100%;
+  transition: all 0.3s ease-in-out;
+  line-height:40px;
+}
+
+
+.card:hover .card__front {
+  transform: translateX(0);
+  transform: translateX(100%); /* マウスオーバーで右側にスライドアウト */
+  z-index: 1;
+}
+
+.card__back {
+  transform: translateX(0);
+  transform: translateX(-100%);
+  z-index: 1; /* 背面 */
+  color: #ff6a00;
+}
+
+
+.card:hover .card__back {
+  transform: translateX(0); /* 背面を前に持ってくる */
+  z-index: 2;
+}
